@@ -8,7 +8,7 @@
     "build": "tsc -b && vite build",
     "lint": "oxlint",
     "preview": "vite preview",
-    "check": "tsc -b && oxlint && vitest run tests/core tests/db --passWithNoTests",
+    "check": "tsc -b && oxlint && vitest run tests/core tests/db",
     "test:e2e": "playwright test"
   },
   "dependencies": {

@@ -293,7 +293,7 @@ jobs:
 
 `concurrency` đặt ở cấp workflow nên bao luôn job `deploy`: hai lần push `main` chạy lần lượt, không huỷ giữa chừng.
 
-- [ ] **Step 6: Verify + đẩy lên**
+- [x] **Step 6: Verify + đẩy lên**
 
 Run: `npx tsc -b && npm run build && npm run test:e2e` — Expected: 1 test pass. (`npm run check` báo "no test files" tới Task 2; trong task này thêm `--passWithNoTests` vào script `check`, Task 2 bỏ đi.)
 
@@ -309,7 +309,7 @@ Commit `chore: scaffold app with ci and pages deploy`, push `main`. Expected: wo
 
 **Interfaces:** Produces `parseDong(text: string): Dong | null`, `formatDong(n: Dong): string`
 
-- [ ] **Step 1: Test** (chạy `npm run check` phải fail vì thiếu module)
+- [x] **Step 1: Test** (chạy `npm run check` phải fail vì thiếu module)
 
 ```ts
 import { describe, expect, it } from 'vitest';
